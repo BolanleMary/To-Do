@@ -1,0 +1,50 @@
+/* Basic CSS Reset/Normalize-like styles */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  font-family: sans-serif; /* Or your preferred default font */
+}
+
+/* Remove default margins and padding from common elements */
+h1, h2, h3, h4, h5, h6, p, ul, ol, figure, blockquote, dl, dd {
+  margin: 0;
+  padding: 0;
+}
+
+/* Reset border styles */
+button, input, select, textarea {
+  /* border: none; */
+  background-color: transparent;
+  padding: 0;
+  font-family: inherit; /* Inherit font from body */
+  font-size: 100%;
+}
+
+/* Remove list styles */
+ul, ol {
+  list-style: none;
+}
+
+/* Make images responsive */
+img, picture, video, canvas, svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Remove default button styles and make them inherit font properties */
+button {
+  cursor: pointer;
+  appearance: none; /* Remove OS-specific styling */
+}
+
+/* Ensure anchors don't have default underline */
+a {
+  text-decoration: none;
+  color: inherit;
+}
