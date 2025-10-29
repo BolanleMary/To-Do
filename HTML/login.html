@@ -6,21 +6,68 @@
     <title>Document</title>
     <link rel="stylesheet" href="../Css/global.css" />
     <link rel="stylesheet" href="../Css/login.css" />
+    <script type="module" src="../Js/login.js" defer></script>
   </head>
   <body>
-    <h3>Sign in</h3>
-    <section class="loginPage">
-      <div class="loginContainer">
-        <input type="text" class="userName" placeholder="Enter Username" />
-        <input type="password" class="password" placeholder="Enter Password" />
-        <label>
-          <input type="checkbox" />
-          Remember me
-        </label>
-      </div>
+    <div class="wrapper">
+      <section class="wrapperContainer">
+        <!-- <div class="backdrop"> -->
+        <!-- <img src="../assets/seeImg.png" alt="image"/>
+      </div> -->
+        <form class="loginContainer" id="formInput">
+          <h3>Sign in</h3>
+          <div class="userWrapper">
+            <aside class="icon">
+              <img src="../assets/User.svg" class="userImg" />
+            </aside>
+            <input 
+            id ="email"
+            required
+            name="user"
+            type="email" 
+            class="userName" 
+            placeholder="Enter Username" />
+          </div>
+          <div class="passwordWrapper">
+            <aside class="icon">
+              <img src="../assets/password.svg"  class="passwordImg" />
+            </aside>
+            
+            <input
+            id ="passwordInput"
+              required
+              name="password"
+              type="password"
+              class="password"
+              placeholder="Enter Password"
+            />
+            <span id="error"></span>
+            <button id="passwordButton" type ="button" class="iconLock">
+              <img src="../assets/lock.svg" id="lockIcon" class="userImg" />
+            </button>
+          </div>
+          <label>
+            
+            <input type="checkbox" id="rememberMe" name="rememberMe"  />
+            Remember me
+          </label>
+          <button class="login" type="submit">Login</button>
+        </form>
+        <div class="imageContainer"><img src="../assets/loginImg.png" /></div>
+      </section>
+    </div>
 
-      <div class="ImageContainer"><img src="../Assets/loginImg.png"</div>
-    </section>
+    <!-- To Explain event propagation -->
+     <div id="grandparent">
+      I am grandparent
+      <div id="parent">
+        I am parent
+        <div id="child">
+        I am Child
+      </div>
+      </div>
+      
+     </div>
   </body>
 </html>
 

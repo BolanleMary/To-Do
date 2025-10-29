@@ -31,11 +31,11 @@ ul, ol {
 }
 
 /* Make images responsive */
-img, picture, video, canvas, svg {
+/* img, picture, video, canvas, svg {
   max-width: 100%;
   height: auto;
   display: block;
-}
+} */
 
 /* Remove default button styles and make them inherit font properties */
 button {
@@ -47,4 +47,15 @@ button {
 a {
   text-decoration: none;
   color: inherit;
+}
+
+:root{
+   font-size: 10px;
+  --primary-font: 'montserrat';
+  --border-radius-main: 8px
+}
+@media (max-width: 765px) {
+  :root {
+    font-size: 8px;
+  }
 }
